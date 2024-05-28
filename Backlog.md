@@ -5,7 +5,7 @@
 * Pridėtas gyvybės indikatorius
 * Pakeistas "Full Auto" powerup veikimas
 * Sukurtas pirmas lygis
-* Patobulinas priešų AI
+* Patobulintas priešų AI
 * Pridėtas objektas, kuris generuoja naujus priešus
 * Atnaujintos tekstūros
 * Main Menu scena pridėta
