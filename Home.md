@@ -36,7 +36,7 @@ Dešinėje, trumpai aprašytos kontrolės:
 
 judėti galima su WASD klavišais, taikytis su pele, šaudyti su kairiuoju pelės mygtuku ir pagreitėti paspaudus SpaceBar.
 
-Settings mygutkas yra dėl grožio :)
+Settings mygtukas yra dėl grožio :)
 Užlipus ant vėliavų žaidimas bus išjungtas(crashins).
 Pašovus Play mygtuką, prasidės pirmas lygis.
 
@@ -47,6 +47,47 @@ Pirmas lygis:
 Šiame lygyje žaidėjas pamatys nemažai naujų objektų:
 
 dėžė - tai powerup'as, į kurį reikia atsimušti (kurių yra daug, siūlome pažaisti ir patys visus pamatyti)
+
 puodas su kiaušiniais - tai priešų spawneris, iš kurio atsiranda po priešą kas 10 sekundžių
+
 kiaušinis - priešas, kuris šaudo ir vejasi žaidėją
+
 kiaušinių dėžė - objektas, kurį reikia pasiekti, kad žaidėjas įveiktų lygį
+
+Antras lygis:
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/7520b204-fa91-458d-b70c-0eca90027485)
+
+Šis lygis yra sunkesnė pirmo lygio versija, nėra daugiau ko ir pridurti.
+
+Trečias lygis:
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/b815d68b-6f52-4ec4-944b-fad06976793c)
+
+Kai prasideda šis lygis, žaidėjas iš karto pradeda prarasti gyvybes, savaime suprantama - jeigu jos pasieks 0, žaidimas bus pralaimėtas.
+
+Šiame lygyje matosi 8 violetiniai rutuliai, kai tie rutuliai yra pašauti, jie žaidėjui gražina dalį prarastų gyvybių. Juos palietęs žaidėjas pralaimės.
+
+Pašovus visus aštuonis rutulius, atsiras pirmas žaidimo bosas — Ilgas
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/8cfcf6f3-8827-42e0-8333-c34eda1599c1)
+
+Šis bosas turi daugiau gyvybių negu įprastas priešas.
+
+Žaidėjas taip pat nenustoja prarasdinėti savo gyvybių bosui atsiradus.
+
+Bosas šaudo dvi skirtingas kulkas - violetinę, kuri veikia taip pat kaip anksčiau nurodyta. Ir mėlyna - jos negalima nei paliesti nei pašauti.
+
+Įveikus bosą, prasidės paskutinis žaidimo lygis:
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/deae6a3a-c5fa-47cd-851e-41c37f4418fc)
+
+Šis lygis tiap pat turi bosą, tačiau jis visai kitoks. 
+
+Lygio tikslas - pasiketi Kiaušinių dėžę kuo greičiau, jeigu nespėji, ateina STORAS ir nuskina žaidėją iš vaizdo:
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/62567d6d-48e1-4bbc-b401-435aec4047a1)
+
+Jeigu žaidėjas pasiekia finišą laiku, žaidimas yra laimimas:
+
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/38a95c00-1949-4966-9ad4-7be2c9b1514e)
