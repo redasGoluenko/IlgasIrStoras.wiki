@@ -7,14 +7,28 @@
 Projekto autoriai yra Kauno Technologijos Universiteto, Programų sistemų, IFF-2/4 grupės studentai: Redas Goluenko, Justinas Lisauskas, Paulius Petruškevičius, Maja Vincevičiūtė.
 
 # Techninė užduotis
+Projektas sukurtas naudojant "Unity" kūrimo aplinką ir C# programavimo kalba. Projekto valdymui, komandos darbui naudota "Jira", bendravimui "Discord".
 
+Pagrindinis projekto techninis reikalavimas - sukurti pilnai funkcionuojantį vieno asmens žaidimą, kuris būtų sukurtas pagal mūsų vizija.
+Pagrindinės įgyvendintos techninės užduotys:
 
+* Meniu su punktais: Start, Exit;
+* Pradėti žaidimą pašovus Start mygtuką;
+* Pasikeistų scena naujame lygyje;
+* Priešai atsirastų šalia kiaušinių puodų;
+* Žaidėjas galėtų šaudyti;
+* Būtų implementuoti Powerup'ai;
+* Priešai atakuotų žaidėja;
+* Žaidimas turėtų paskutinį lygi, su sunkiausiai įveikiamu priešu, ir pergalės ekraną;
+* Žaidimas turėtų būti įveikiamas, bet ir sunkus;
+
+Pilnas ir išsamus techninių užduočių sąrašas(backlog) [čia](https://github.com/redasGoluenko/IlgasIrStoras/wiki/Backlog)
 
 # Architekūra
 
 Atidarius programą yra paleidžiama "PlayerController" klasė, ši klasė leidžia žaidėjui kontroliuoti tanką ir atlikti visokius veiksmus. Šovus į "Play" mygtuką, yra inicijuojama "SceneControl" klasė, kuri perjungia scenas, žaidėjui atlikus tam tikrus veiksmus. "AudioManager" - reguliuoja garsą. Prasidėjus pirmajam lygiui, pradeda veikti daug skirtingų klasių:
 "Enemy" klasė - leidžia priešui vytis ir šaudyti į žaidėją. Ji skaičiuoja optimaliausią kelią tarp žaidėjo ir priešo, nustato kada priešas gali šaudyti ir kada jis miršta.
-"Enemy Spawner" klasė - yra tsakinga už tai, kad priešai atsirastų.
+"Enemy Spawner" klasė - yra atsakinga už tai, kad priešai atsirastų.
 "Healthbar" klasė - judina gyvybių indikatorių, pagal tai kiek gyvybių turi žaidėjas.
 "Follow mouse" - padaro, kad taikinys sektų pelę.
 "DamageUI" - spalvina priešus raudonai, kai jie sužeisti.
