@@ -12,7 +12,20 @@ Projekto autoriai yra Kauno Technologijos Universiteto, Programų sistemų, IFF-
 
 # Architekūra
 
+Atidarius programą yra paleidžiama "PlayerController" klasė, ši klasė leidžia žaidėjui kontroliuoti tanką ir atlikti visokius veiksmus. Šovus į "Play" mygtuką, yra inicijuojama "SceneControl" klasė, kuri perjungia scenas, žaidėjui atlikus tam tikrus veiksmus. "AudioManager" - reguliuoja garsą. Prasidėjus pirmajam lygiui, pradeda veikti daug skirtingų klasių:
+"Enemy" klasė - leidžia priešui vytis ir šaudyti į žaidėją. Ji skaičiuoja optimaliausią kelią tarp žaidėjo ir priešo, nustato kada priešas gali šaudyti ir kada jis miršta.
+"Enemy Spawner" klasė - yra tsakinga už tai, kad priešai atsirastų.
+"Healthbar" klasė - judina gyvybių indikatorių, pagal tai kiek gyvybių turi žaidėjas.
+"Follow mouse" - padaro, kad taikinys sektų pelę.
+"DamageUI" - spalvina priešus raudonai, kai jie sužeisti.
+"weapon" - klasė atsakinga už kulkų veikimą, greitį.
+"bullet" - klasė atsakinga už kulkų atsimušimą nuo objektų ir visas kitas savybes
+"DeathText" - į ekraną išveda tekstą kai žaidėjas pralaimi.
 
+"BossHealthBar" - klasė atsakinga už bosų gyvybių indikatorius ir jų veikimą.
+"Nuke" - klasė atsakinga už pirmo boso mėlynas kulkas (padaro, kad bosas įgautų labai daug greičio kai jo mėlyna kulka yra sunaikinta)
+"powerup" - klasė priskiria žaidėjui vieną iš daugeliu patobulinimų, kai yra paliečiamos dėžės.
+"ShootOrb" - klasė atsakinga už violetinius rutulius (žaidimo objektas, kuris gydo žaidėją)
 
 # Testavimas
 
