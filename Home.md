@@ -111,7 +111,7 @@ Bosas šaudo dvi skirtingas kulkas - violetinę, kuri veikia taip pat kaip anks�
 
 Šis lygis tiap pat turi bosą, tačiau jis visai kitoks. 
 
-Lygio tikslas - pasiketi Kiaušinių dėžę kuo greičiau, jeigu nespėji, ateina STORAS ir nuskina žaidėją iš vaizdo:
+Lygio tikslas - pasiekti kiaušinių dėžę kuo greičiau, jeigu nespėji, ateina STORAS ir nuskina žaidėją iš vaizdo:
 
 ![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/62567d6d-48e1-4bbc-b401-435aec4047a1)
 
