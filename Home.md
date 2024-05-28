@@ -47,9 +47,6 @@ Pirmas lygis:
 Šiame lygyje žaidėjas pamatys nemažai naujų objektų:
 
 dėžė - tai powerup'as, į kurį reikia atsimušti (kurių yra daug, siūlome pažaisti ir patys visus pamatyti)
-
 puodas su kiaušiniais - tai priešų spawneris, iš kurio atsiranda po priešą kas 10 sekundžių
-
 kiaušinis - priešas, kuris šaudo ir vejasi žaidėją
-
 kiaušinių dėžė - objektas, kurį reikia pasiekti, kad žaidėjas įveiktų lygį
