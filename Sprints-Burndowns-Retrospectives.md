@@ -4,7 +4,7 @@ pirmas sprintas:
 
 ![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/0ce60378-74ea-486a-951a-edf01193ee75)
 
-![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/c9eb8d1a-ae4f-48ff-82ca-920274253cb5)
+![image](https://github.com/redasGoluenko/IlgasIrStoras/assets/162721607/ec5a260d-043b-47a9-b02b-c0113af413c8)
 
 antras sprintas:
 
